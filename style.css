@@ -77,4 +77,18 @@ header {
 
 }
 
+.ascii_link{
 
+    font-family: monospace;
+    color: rebeccapurple;
+    font-weight: bold;
+    text-decoration: none;
+    border: 2px dashed rebeccapurple;
+    padding: 4px 10px;
+    display: inline-block;
+    font-size: 1.05rem;
+    display: block;
+    width: fit-content;
+    margin: 0 auto;
+
+}
