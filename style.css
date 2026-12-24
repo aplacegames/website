@@ -99,3 +99,14 @@ header {
     margin: 0 auto;
 
 }
+
+
+.small_link {
+    font-size: 0.9rem;
+    padding: 2px 8px;
+    display: inline-block;
+    margin: 4px 0;
+
+
+
+}
