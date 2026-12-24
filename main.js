@@ -27,17 +27,17 @@ function open_tab (evt, tabName){
 }
 
 
-async function load_blog (){
-    const container = document.getElementById("blog_post");
+async function load_blog (json_path, file_folder, container_id){
+    const container = document.getElementById(container_id);
 
-    const response = await fetch('posts.json');
+    const response = await fetch(json_path);
     const posts = await response.json();
 
     posts.sort((a,b) => b.date.localeCompare(a.date));
 
     for (const post of posts){
 
-        const file_response = await fetch("posts/" + post.file);
+        const file_response = await fetch(file_folder + post.file);
         const content = await file_response.text();
 
         const article = document.createElement("article");
